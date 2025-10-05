@@ -1,0 +1,39 @@
+body{
+    background: radial-gradient(circle at top left, blue, rgb(13, 13, 50));
+}
+.app-head{
+    background: radial-gradient(circle at top left, rgb(70, 70, 175), #000000);
+}
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(-2%);
+        animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+    }
+
+    50% {
+        transform: none;
+        animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+    }
+}
+
+.bounce-animation {
+    animation: bounce 1s infinite;
+}
+
+::-webkit-scrollbar {
+    width: 5px;
+}
+
+::-webkit-scrollbar-track {
+    background: #353535;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #37017d;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #04006a;
+}

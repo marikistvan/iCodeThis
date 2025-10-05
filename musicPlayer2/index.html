@@ -1,0 +1,48 @@
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link href="styles.css" rel="stylesheet">
+
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link href='https://cdn.boxicons.com/fonts/brands/boxicons-brands.min.css' rel='stylesheet'>
+    <link href='https://cdn.boxicons.com/fonts/transformations.min.css' rel='stylesheet'>
+</head>
+
+<body class="flex justify-center items-center min-h-screen">
+    <div class="app-head flex flex-col items-center h-[80%] w-[50%] shadow-lg shadow-black/40 rounded-lg">
+        <div class="flex justify-between w-[100%] mb-5 mt-2">
+            <button class='bx bx-arrow-left bx-sm border-blue-900 border-[1px] rounded-full ml-2'  style='color:#ffffff' id="exitButton"></button>
+            <button class='bx bx-dots-vertical bx-sm border-blue-900 border-[1px] rounded-full mr-2'  style='color:#ffffff'></button>
+        </div>
+        <div class="pl-[4rem] pr-[4rem] max-w-[400px] min-w-[200px]">
+            <img class="shadow-black/40 shadow-lg mb-1" alt="" id="musicPhoto">
+        </div>
+        <h1 class="text-white text-[1.2rem] text-shadow-sm text-shadow-black/40" id="musicName"></h1>
+        <h2 class="text-white/40 text-[0.6rem]" id="musicAuthor"></h2>
+        <input type="range" min="0" value="0" step="1" class="w-[100%] slider" id="myRange">
+        <div class="app-body w-[100%] border-t-black">
+            <div class="flex justify-end text-[10px] text-white/50 mr-2">
+                <span id="musicTime"></span>
+                <span>/</span>
+                <span id="musicLength"></span>
+            </div>
+            <div class="text-white flex justify-center items-center mb-2">
+                <button class='bx bx-shuffle bx-xm border-blue-900 border-[1px] rounded-full p-1 mr-2' id="shuffleButton"></button>
+                <button class='bx bx-fast-forward bx-xm border-blue-900 border-[1px] rounded-full p-1 mr-2 rotate-180' id="previousButton"></button>
+                <button class='hidden bx bx-pause bx-xm border-blue-900 border-[1px] rounded-full p-1 mr-2'id="pauseButton"></button>
+                <button class='bx bx-play bx-xm border-blue-900 border-[1px] rounded-full p-1 mr-2' id="playButton"></button>
+                <button class='bx bx-fast-forward bx-xm border-blue-900 border-[1px] rounded-full p-1 mr-2' id="nextButton"></button>
+                <button class='bx bx-repeat bx-xm border-blue-900 border-[1px] rounded-full p-1 mr-2' id="repeatButton"></button>
+            </div>
+            <ul id="music-list" class="text-white/40 text-lg p-3 max-h-[10rem] overflow-y-scroll"></ul>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
